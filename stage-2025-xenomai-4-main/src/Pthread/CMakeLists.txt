@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.23)
+add_executable(evl_pthread evl_pthread.c)
+target_link_libraries(evl_pthread PUBLIC evl)
+add_executable(evl_pthread_isol evl_pthread_isol.c)
+target_link_libraries(evl_pthread_isol PUBLIC evl)
+install(TARGETS evl_pthread evl_pthread_isol DESTINATION "bin")
